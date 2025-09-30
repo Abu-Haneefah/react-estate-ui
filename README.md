@@ -39,8 +39,6 @@ Here are the main technologies (you can modify or add more):
 
 ## 📸 Screenshots / Preview
 
-*(Insert real screenshots here)*  
-
 | Screen | Preview |
 |--------|---------|
 | Property Listing Page | ![Listing](./screenshots/listing.png) |
